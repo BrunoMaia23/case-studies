@@ -2,7 +2,7 @@
 
 # Plataforma de dados de uma rede de franquias
 
-> Código privado de uma empresa brasileira de franquias de restaurantes onde trabalho. Este texto foi escrito para publicação: identificadores e números de negócio ficaram de fora e as contagens estão arredondadas. A plataforma e este texto foram construídos em par com uma IA e com fluxos multiagentes: [como eu trabalho com IA](https://github.com/BrunoMaia23/BrunoMaia23/blob/main/how-i-work-with-ai/README.pt-br.md), página que também explica as marcas "medido" e "relatado" usadas abaixo.
+> Código privado de uma empresa brasileira de franquias de restaurantes onde atuo como prestador de serviço (PJ). Este texto foi escrito para publicação: identificadores e números de negócio ficaram de fora e as contagens estão arredondadas. A plataforma e este texto foram construídos em par com uma IA e com fluxos multiagentes: [como eu trabalho com IA](https://github.com/BrunoMaia23/BrunoMaia23/blob/main/how-i-work-with-ai/README.pt-br.md), página que também explica as marcas "medido" e "relatado" usadas abaixo.
 
 ## Resumo
 

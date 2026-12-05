@@ -2,7 +2,7 @@
 
 # Franchise data platform
 
-> Private code of a Brazilian restaurant-franchise company I work for. This text was written for publication: identifiers and business figures are omitted and counts are rounded. The platform and this write-up were built with an AI pair engineer and multi-agent workflows: [how I work with AI](https://github.com/BrunoMaia23/BrunoMaia23/tree/main/how-i-work-with-ai), which also explains the "measured" and "reported" labels used below.
+> Private code of a Brazilian restaurant-franchise company where I work as an independent contractor. This text was written for publication: identifiers and business figures are omitted and counts are rounded. The platform and this write-up were built with an AI pair engineer and multi-agent workflows: [how I work with AI](https://github.com/BrunoMaia23/BrunoMaia23/tree/main/how-i-work-with-ai), which also explains the "measured" and "reported" labels used below.
 
 ## Summary
 

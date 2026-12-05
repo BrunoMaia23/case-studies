@@ -11,7 +11,7 @@ Ir para: [uma escrita que dá timeout depois de surtir efeito](#a-uma-escrita-po
 > - Modelo de linguagem: nenhum é chamado; o ponto de extensão é um stub e a IA fica desligada por configuração.
 > - Uso: nunca foi usado por franqueados reais; o piloto nunca foi liberado.
 > - Autoria e evidência: código, testes e documentos foram escritos por um assistente de IA trabalhando como meu par de engenharia, sob a minha direção ([como eu trabalho com IA](https://github.com/BrunoMaia23/BrunoMaia23/blob/main/how-i-work-with-ai/README.pt-br.md)); os resultados são os relatados pelos documentos do projeto, não executados de novo para este texto.
-> - Código privado de uma empresa brasileira de franquias de restaurantes onde trabalho. Este texto foi escrito para publicação: identificadores, fornecedores e números de negócio ficaram de fora.
+> - Código privado de uma empresa brasileira de franquias de restaurantes onde atuo como prestador de serviço (PJ). Este texto foi escrito para publicação: identificadores, fornecedores e números de negócio ficaram de fora.
 
 **Código:** privado; esta página é o único material público. Não há nada para clonar ou executar.
 

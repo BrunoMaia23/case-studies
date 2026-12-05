@@ -11,7 +11,7 @@ Jump to: [a write that times out after taking effect](#a-a-write-can-time-out-af
 > - Language model: none called; the hook is a stub and AI is off by configuration.
 > - Usage: never used by real franchisees; the pilot was never enabled.
 > - Authorship and evidence: code, tests and documents were written by an AI pair engineer under my direction ([how I work with AI](https://github.com/BrunoMaia23/BrunoMaia23/tree/main/how-i-work-with-ai)); results are as reported by the project documents, not re-run for this text.
-> - Private code of a Brazilian restaurant-franchise company I work for. This text was written for publication: identifiers, vendors and business figures are omitted.
+> - Private code of a Brazilian restaurant-franchise company where I work as an independent contractor. This text was written for publication: identifiers, vendors and business figures are omitted.
 
 **Code:** private; this page is the only public artifact. Nothing here can be cloned or run.
 
